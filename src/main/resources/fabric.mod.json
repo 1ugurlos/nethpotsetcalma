@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "id": "nethpotsetcalma",
+  "version": "${version}",
+  "name": "NethpotSetCalma",
+  "environment": "client",
+  "entrypoints": {
+    "client": [
+      "com.nethpotsetcalma.NethpotSetCalmaClient"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.16.0",
+    "minecraft": "~1.21.11",
+    "fabric-api": "*"
+  }
+}
